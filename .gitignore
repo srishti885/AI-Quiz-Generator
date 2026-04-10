@@ -1,0 +1,23 @@
+# --- NODE MODULES ---
+node_modules/
+
+# --- API KEYS & SECRETS (MOST IMPORTANT) ---
+.env
+.env.local
+*.env
+
+# --- BUILD & DIST ---
+dist/
+build/
+out/
+
+# --- DEBUG & LOGS ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# --- EDITOR SETTINGS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
